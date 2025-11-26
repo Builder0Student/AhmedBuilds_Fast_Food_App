@@ -1,11 +1,15 @@
 import {View, Text, TouchableOpacity, Image} from 'react-native'
 import React from 'react'
 import {images} from "@/constants";
+import {useCart} from "@/contexts/CartContext";
+import {router} from "expo-router";
 
 const CartButton = () => {
-    const total_items =10;
+    const {getTotalItems} = useCart();
+    const total_items = getTotalItems();
+
     return (
-        <TouchableOpacity className={"cart-btn"} onPress={() =>{}}>
+        <TouchableOpacity className={"cart-btn"} onPress={() => router.push("/cart")}>
             <Image source={images.bag} className={"size-5"} resizeMode={"contain"}/>
 
             {total_items > 0 && (

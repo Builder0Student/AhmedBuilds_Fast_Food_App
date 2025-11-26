@@ -157,6 +157,41 @@ export const toppings = [
     },
 ];
 
+export const menuItems = [
+    {
+        id: "1",
+        name: "Classic Burger",
+        price: 8.99,
+        image: burgerOne,
+        category: "Burger",
+        rating: 4.5,
+    },
+    {
+        id: "2",
+        name: "Cheese Burger",
+        price: 9.99,
+        image: burgerTwo,
+        category: "Burger",
+        rating: 4.7,
+    },
+    {
+        id: "3",
+        name: "Pepperoni Pizza",
+        price: 12.99,
+        image: pizzaOne,
+        category: "Pizza",
+        rating: 4.8,
+    },
+    {
+        id: "4",
+        name: "Chicken Burrito",
+        price: 10.99,
+        image: buritto,
+        category: "Burrito",
+        rating: 4.6,
+    },
+];
+
 export const images = {
     avatar,
     avocado,
